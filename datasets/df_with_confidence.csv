@@ -1,0 +1,452 @@
+Applicant_ID,Applicant_Name,Gender,University,Education_Level,CGPA,Experience_Years,Job_Applied,Company,Skills_Score,Interview_Score,Final_Decision,confidence_score,confidence_level
+21,Victoria Scott,Male,RWTH Aachen University,Bachelors,3.56,2,Data Architect (AI Infrastructure),UBS,59,57,Rejected,0.6216436357349666,Low
+22,Natalie Hill,Female,University of Helsinki,Bachelors,3.48,1,AI Research Scientist,Ford,67,73,Rejected,0.9802487871202966,High
+24,Jonathan Lopez,Female,University of Sheffield,Bachelors,3.72,3,AI Ethics & Compliance Officer,Bain & Company,52,69,Rejected,0.9585478164006722,High
+26,Christian Collins,Female,University of Florida,Bachelors,3.67,4,Reinforcement Learning Researcher,Ford,54,84,Rejected,0.5133634092512223,Low
+30,Eric Walker,Male,University of Cambridge,Bachelors,3.62,3,AI Product Manager,ExxonMobil,83,45,Selected,0.9283952982020914,High
+44,Sean Rogers,Male,Sorbonne University,Masters,3.67,1,Data Architect (AI Infrastructure),EY,61,47,Selected,0.5695723817763942,Low
+45,Daniel Carter,Female,Carnegie Mellon University,Bachelors,3.69,1,AI Ethics & Compliance Officer,Citigroup,72,87,Selected,0.7842458314561869,Medium
+46,William Taylor,Male,London School of Economics,Bachelors,3.54,0,Deep Learning Specialist,Shell,53,70,Rejected,0.9424711853673087,High
+52,Kyle Reed,Female,Michigan State University,Bachelors,3.53,4,Reinforcement Learning Researcher,Apple,86,54,Selected,0.6776235357362326,Low
+53,Penelope Jenkins,Male,California Institute of Technology,Bachelors,3.7,0,Machine Learning Engineer,Meta,82,90,Selected,0.6480495658069513,Low
+56,Alexander Adams,Female,Stockholm University,Masters,3.74,3,AI Research Scientist,KPMG,60,91,Rejected,0.8693565408779391,High
+58,Dylan Stewart,Male,King’s College London,Masters,3.48,2,AI Research Scientist,Samsung,84,81,Selected,0.6203486141254306,Low
+59,Aaron Edwards,Female,Heidelberg University,Masters,3.45,0,Reinforcement Learning Researcher,Unilever,63,90,Rejected,0.6290177097312644,Low
+64,Matthew Thomas,Female,Johns Hopkins University,Masters,3.51,4,AI Research Scientist,Samsung,92,63,Selected,0.5419649228529364,Low
+65,Layla Powell,Female,Seoul National University,Bachelors,3.58,1,Deep Learning Specialist,General Electric,48,62,Selected,0.8123177195496978,Medium
+72,Christopher Moore,Female,Tohoku University,Masters,3.57,4,AI Ethics & Compliance Officer,SpaceX,58,69,Selected,0.8016035058329454,Medium
+75,Samuel Green,Male,Hong Kong University of Science and Technology,Bachelors,3.75,4,AI Research Scientist,PayPal,73,60,Rejected,0.5468370042267211,Low
+76,James Anderson,Male,Aalto University,Bachelors,3.4,1,AI Product Manager,General Electric,93,74,Selected,0.6829749110246968,Low
+77,Zoey Coleman,Female,University College London,Bachelors,3.52,0,AI Research Scientist,Goldman Sachs,53,85,Selected,0.8573961429216299,High
+81,Daniel Carter,Male,University College London,Bachelors,3.48,2,Reinforcement Learning Researcher,Oracle,90,71,Selected,0.9488510356168416,High
+86,Olivia Baker,Female,London School of Economics,Masters,3.57,3,Computer Vision Engineer,Booking.com,47,64,Rejected,0.9587159609168705,High
+90,Lauren Wright,Male,KTH Royal Institute of Technology,Masters,3.57,5,AI Ethics & Compliance Officer,Ford,83,66,Selected,0.5589372504636332,Low
+98,Daniel Carter,Female,University of Colorado Boulder,Bachelors,3.8,4,Reinforcement Learning Researcher,Apple,82,57,Selected,0.53341796067471,Low
+99,Andrew Thompson,Male,Ludwig Maximilian University of Munich,Masters,3.67,1,Data Architect (AI Infrastructure),JP Morgan Chase,86,74,Rejected,0.8407115580645808,Medium
+100,Emily Bennett,Male,University of Tokyo,Bachelors,3.79,2,Reinforcement Learning Researcher,Salesforce,59,52,Selected,0.7406684969700665,Medium
+107,David Johnson,Male,Technion – Israel Institute of Technology,Bachelors,3.8,5,MLOps Engineer,NVIDIA,74,94,Selected,0.7632871018792278,Medium
+111,Ethan Mitchell,Male,University of Virginia,Masters,3.71,2,AI Research Scientist,Samsung,56,81,Selected,0.5035349819309627,Low
+115,Ethan Mitchell,Male,University of Sydney,Bachelors,3.63,1,AI Ethics & Compliance Officer,EY,74,56,Rejected,0.9683333690564966,High
+118,Nathan Sanchez,Female,Polytechnic Institute of Paris,Bachelors,3.69,5,NLP Engineer (Natural Language Processing),Airbus,57,53,Rejected,0.5272087442238058,Low
+122,Andrew Thompson,Female,Columbia University,Masters,3.76,5,AI Ethics & Compliance Officer,Boston Consulting Group,73,80,Selected,0.5977906658722265,Low
+129,Owen Campbell,Female,University of Pennsylvania,Bachelors,3.7,1,Machine Learning Engineer,Goldman Sachs,67,83,Selected,0.6228389266919255,Low
+133,Laura Martinez,Male,University of Texas at Austin,Bachelors,3.41,0,AI Ethics & Compliance Officer,Ford,56,59,Rejected,0.9116030358280729,High
+140,Andrew Thompson,Male,University of St Andrews,Bachelors,3.8,1,AI Research Scientist,Deloitte,93,90,Rejected,0.5923542142740597,Low
+142,Laura Martinez,Male,Purdue University,Masters,3.4,2,Deep Learning Specialist,Panasonic,63,65,Selected,0.7465504670896903,Medium
+143,Sean Rogers,Female,Columbia University,Masters,3.59,4,Machine Learning Engineer,TotalEnergies,65,94,Rejected,0.5265341333483964,Low
+146,Kyle Reed,Female,Imperial College London,Bachelors,3.65,2,NLP Engineer (Natural Language Processing),Airbus,56,76,Selected,0.6791252026180846,Low
+150,Lily Peterson,Female,Pennsylvania State University,Bachelors,3.47,3,Reinforcement Learning Researcher,Panasonic,83,86,Selected,0.881179036559212,High
+164,Isabella Cox,Male,University of New South Wales,Bachelors,3.68,2,MLOps Engineer,PwC,85,57,Rejected,0.6037637314884492,Low
+165,Christian Collins,Female,Massachusetts Institute of Technology,Bachelors,3.59,2,MLOps Engineer,IBM,86,53,Selected,0.9398186492216662,High
+170,Madison Wood,Male,University of St Andrews,Masters,3.65,1,Data Architect (AI Infrastructure),Credit Suisse,55,84,Rejected,0.9305793640860076,High
+173,Aaron Edwards,Female,University of Illinois Urbana-Champaign,Masters,3.77,3,AI Ethics & Compliance Officer,VMware,45,55,Rejected,0.5259692527688482,Low
+185,Jacob Turner,Male,Georgia Institute of Technology,Bachelors,3.4,5,AI Research Scientist,Bain & Company,58,54,Selected,0.97888387861476,High
+186,Mia Howard,Male,University of Wisconsin–Madison,Masters,3.78,5,Computer Vision Engineer,Unilever,53,75,Selected,0.7307713498058073,Medium
+187,Mark White,Female,Columbia University,Masters,3.62,3,Deep Learning Specialist,Capgemini,90,89,Rejected,0.8712624475427452,High
+194,Grace Cooper,Female,Polytechnic Institute of Paris,Masters,3.46,1,NLP Engineer (Natural Language Processing),Google,76,67,Rejected,0.8787621248546658,High
+196,Lily Peterson,Female,University of Wisconsin–Madison,Masters,3.67,3,Reinforcement Learning Researcher,Square,94,49,Selected,0.7153649723050455,Medium
+216,Audrey Long,Male,Polytechnic Institute of Paris,Masters,3.59,1,Machine Learning Engineer,Procter & Gamble,56,58,Selected,0.7566753649580017,Medium
+217,Ian Cook,Female,University of California Berkeley,Masters,3.55,2,Data Architect (AI Infrastructure),Airbus,71,91,Rejected,0.7820278037275312,Medium
+220,Olivia Baker,Male,Johns Hopkins University,Masters,3.51,0,Data Architect (AI Infrastructure),Bain & Company,65,94,Selected,0.8835573304129897,High
+227,Jason Lewis,Female,Carnegie Mellon University,Bachelors,3.69,3,Machine Learning Engineer,Cisco,80,48,Selected,0.5733499904674467,Low
+242,Alexander Adams,Male,University of Texas at Austin,Masters,3.67,2,AI Product Manager,NVIDIA,72,81,Selected,0.6736890795926189,Low
+247,Elizabeth Young,Female,New York University,Bachelors,3.48,2,Reinforcement Learning Researcher,PwC,92,50,Selected,0.7246485703131488,Medium
+248,Kyle Reed,Female,University of Bristol,Bachelors,3.42,4,Deep Learning Specialist,Citigroup,63,89,Selected,0.5293239736755043,Low
+251,Sophia Richardson,Female,New York University,Bachelors,3.44,4,NLP Engineer (Natural Language Processing),Amazon,57,56,Selected,0.7385891216966278,Medium
+253,Christopher Moore,Male,University of California Berkeley,Masters,3.7,1,NLP Engineer (Natural Language Processing),Unilever,84,72,Rejected,0.8963711933320015,High
+263,Laura Martinez,Female,University of Glasgow,Masters,3.76,4,NLP Engineer (Natural Language Processing),PepsiCo,88,53,Rejected,0.5446830110029499,Low
+265,Steven Harris,Male,University of Chicago,Bachelors,3.52,2,NLP Engineer (Natural Language Processing),Citigroup,54,64,Selected,0.5322135950220968,Low
+267,Aaron Edwards,Male,University of Geneva,Masters,3.69,1,Machine Learning Engineer,UBS,70,63,Selected,0.5451715219922535,Low
+268,Robert Smith,Female,KAIST,Bachelors,3.66,3,AI Ethics & Compliance Officer,Credit Suisse,89,67,Rejected,0.9058437811319228,High
+271,Ella Ward,Female,California Institute of Technology,Bachelors,3.52,0,Deep Learning Specialist,Nestlé,61,72,Selected,0.6268819987202399,Low
+273,Rachel Harris,Male,University of São Paulo,Masters,3.56,3,Data Architect (AI Infrastructure),Airbus,92,84,Rejected,0.9794399912748568,High
+278,Amanda Walker,Male,Stanford University,Bachelors,3.48,4,AI Product Manager,Spotify,53,86,Selected,0.7300398845352866,Medium
+284,Jason Lewis,Female,University of Texas at Austin,Masters,3.57,1,Reinforcement Learning Researcher,SpaceX,46,94,Selected,0.949091564585112,High
+289,Hannah Adams,Male,University of Wisconsin–Madison,Bachelors,3.75,4,Reinforcement Learning Researcher,Salesforce,75,57,Selected,0.825130800355299,Medium
+294,Mark White,Male,University of Nottingham,Masters,3.74,4,AI Product Manager,NVIDIA,59,88,Rejected,0.5529421088639397,Low
+298,Joshua Garcia,Male,University of British Columbia,Masters,3.77,5,MLOps Engineer,Tesla,80,77,Rejected,0.7090898260064042,Medium
+302,Kyle Reed,Female,University of Sydney,Masters,3.46,0,AI Product Manager,Mercedes-Benz,61,52,Selected,0.6995506750514461,Low
+314,Sarah Thompson,Male,Aarhus University,Masters,3.44,1,Computer Vision Engineer,Deloitte,95,75,Rejected,0.999498550121555,High
+316,Layla Powell,Female,Arizona State University,Bachelors,3.52,1,AI Product Manager,NVIDIA,61,91,Selected,0.7741138416897579,Medium
+322,Avery Barnes,Female,University of Bristol,Masters,3.77,4,MLOps Engineer,Broadcom,95,47,Selected,0.8533401805031144,High
+323,Elizabeth Young,Male,KTH Royal Institute of Technology,Masters,3.78,4,AI Ethics & Compliance Officer,Mercedes-Benz,46,65,Rejected,0.9924416341820396,High
+338,Alexander Adams,Female,University of Edinburgh,Bachelors,3.47,5,Machine Learning Engineer,McKinsey & Company,47,53,Rejected,0.8649853398365118,High
+341,Laura Martinez,Female,Delft University of Technology,Bachelors,3.54,0,NLP Engineer (Natural Language Processing),Nestlé,62,90,Selected,0.7856870627089634,Medium
+343,Jacob Turner,Female,University of Minnesota,Masters,3.47,3,Computer Vision Engineer,Broadcom,92,90,Selected,0.7049729925428936,Medium
+347,Grace Cooper,Female,University of Cambridge,Bachelors,3.4,5,MLOps Engineer,LG,75,77,Selected,0.978278705855661,High
+356,Steven Harris,Male,RWTH Aachen University,Bachelors,3.72,3,Deep Learning Specialist,Square,50,78,Rejected,0.9078902684397039,High
+358,Lily Peterson,Male,University of Warwick,Bachelors,3.68,5,AI Product Manager,Accenture,67,60,Selected,0.6984507263578341,Low
+359,Isaac Parker,Female,University of Tokyo,Masters,3.43,4,MLOps Engineer,Deloitte,66,49,Selected,0.6408376726284088,Low
+360,Aaron Edwards,Female,Princeton University,Masters,3.59,3,Data Architect (AI Infrastructure),Cognizant,46,51,Selected,0.7318803446168434,Medium
+366,Lucas Roberts,Male,KTH Royal Institute of Technology,Masters,3.76,2,NLP Engineer (Natural Language Processing),Bank of America,80,70,Rejected,0.794387453514894,Medium
+367,William Taylor,Male,Osaka University,Masters,3.76,3,Data Architect (AI Infrastructure),BP,61,64,Selected,0.8667073574185471,High
+371,David Johnson,Male,Columbia University,Masters,3.77,1,Deep Learning Specialist,SpaceX,49,83,Selected,0.6555663468712623,Low
+372,Patrick Hill,Male,University of Amsterdam,Masters,3.73,0,NLP Engineer (Natural Language Processing),Stripe,54,94,Rejected,0.7037371154261642,Medium
+374,Lily Peterson,Female,Princeton University,Bachelors,3.72,2,Deep Learning Specialist,Shell,63,93,Selected,0.5691642210808531,Low
+375,Daniel Carter,Male,University of Auckland,Masters,3.73,3,Computer Vision Engineer,Google,54,87,Rejected,0.6910856999673316,Low
+378,Amanda Walker,Male,University of Cambridge,Bachelors,3.63,1,Data Architect (AI Infrastructure),Sony,50,57,Selected,0.5337905546878137,Low
+381,Caleb Evans,Male,University of Nottingham,Bachelors,3.64,1,AI Product Manager,Citigroup,64,49,Rejected,0.9386827857222213,High
+383,Layla Powell,Male,University of Washington,Masters,3.54,0,Data Architect (AI Infrastructure),Goldman Sachs,91,55,Selected,0.6883559364422771,Low
+386,Paul Martin,Male,University of Southern California,Bachelors,3.54,0,Data Architect (AI Infrastructure),Spotify,79,77,Selected,0.5452898918427332,Low
+389,Megan Lopez,Male,University of New South Wales,Bachelors,3.51,1,AI Product Manager,Spotify,48,60,Selected,0.550074180456023,Low
+394,Zachary Morris,Female,University of Minnesota,Bachelors,3.52,2,Deep Learning Specialist,JP Morgan Chase,67,82,Selected,0.9712468810968883,High
+398,Steven Harris,Male,University of Leeds,Masters,3.62,5,AI Product Manager,Tesla,66,69,Selected,0.7226048558965085,Medium
+403,Adam Hall,Female,University of New South Wales,Bachelors,3.64,0,Computer Vision Engineer,Coca-Cola,83,57,Rejected,0.9820142578868511,High
+407,Caleb Evans,Male,University of Waterloo,Masters,3.58,3,Computer Vision Engineer,SAP,54,91,Rejected,0.6556230156122235,Low
+417,Nicole Hall,Male,Vienna University of Technology,Bachelors,3.45,5,AI Research Scientist,Broadcom,71,90,Selected,0.524423625383542,Low
+419,Audrey Long,Female,University of Sheffield,Bachelors,3.78,1,AI Ethics & Compliance Officer,ExxonMobil,79,92,Rejected,0.6497900133918615,Low
+423,Kyle Reed,Female,University of Colorado Boulder,Bachelors,3.51,1,Deep Learning Specialist,Google,94,83,Selected,0.635282392217323,Low
+424,Ian Cook,Male,University of Maryland,Bachelors,3.45,2,NLP Engineer (Natural Language Processing),Boston Consulting Group,50,68,Selected,0.5047397433431564,Low
+428,Kyle Reed,Female,University of Bristol,Bachelors,3.53,5,Machine Learning Engineer,Google,82,52,Selected,0.9669400308322071,High
+431,Laura Martinez,Male,University of Cambridge,Masters,3.62,5,Machine Learning Engineer,ExxonMobil,95,90,Selected,0.8105847809083007,Medium
+434,Samantha Green,Female,KTH Royal Institute of Technology,Masters,3.61,0,AI Ethics & Compliance Officer,Volkswagen,66,51,Rejected,0.8984541315248588,High
+441,Christian Collins,Male,King’s College London,Bachelors,3.77,3,AI Product Manager,UBS,60,90,Rejected,0.5291661303609725,Low
+442,Samuel Green,Male,Osaka University,Bachelors,3.49,0,NLP Engineer (Natural Language Processing),Deloitte,59,45,Selected,0.6120153589967965,Low
+448,Joshua Garcia,Male,University of St Andrews,Masters,3.5,5,AI Research Scientist,Barclays,92,58,Rejected,0.5482267458933557,Low
+453,Adam Hall,Female,Stockholm University,Bachelors,3.74,5,Data Architect (AI Infrastructure),Intel,46,65,Selected,0.7119310503087007,Medium
+454,Sarah Thompson,Male,University of Sydney,Masters,3.72,4,Machine Learning Engineer,KPMG,93,93,Selected,0.5146710793455314,Low
+456,Samantha Green,Male,Georgia Institute of Technology,Bachelors,3.7,3,Computer Vision Engineer,SAP,65,72,Selected,0.7194190638186424,Medium
+458,Scott Young,Female,University of Melbourne,Bachelors,3.51,5,Deep Learning Specialist,Amazon,72,90,Selected,0.8203511707784472,Medium
+460,Matthew Thomas,Male,Arizona State University,Bachelors,3.48,2,AI Research Scientist,PwC,64,49,Selected,0.5741321214221456,Low
+463,Natalie Hill,Female,University of Chicago,Masters,3.71,4,Machine Learning Engineer,Bank of America,59,51,Rejected,0.7245109401174422,Medium
+466,Scott Young,Male,University of Oxford,Masters,3.75,5,Deep Learning Specialist,Visa,53,67,Selected,0.5252091854869818,Low
+470,Dylan Stewart,Male,Harvard University,Bachelors,3.51,3,Data Architect (AI Infrastructure),Apple,50,70,Selected,0.6309006021471153,Low
+472,Olivia Baker,Male,Eindhoven University of Technology,Bachelors,3.57,3,Reinforcement Learning Researcher,Panasonic,81,84,Rejected,0.9445288611286403,High
+477,Brandon King,Male,University of Zurich,Bachelors,3.76,4,Data Architect (AI Infrastructure),Salesforce,68,87,Rejected,0.6034710820023864,Low
+482,Laura Martinez,Female,California Institute of Technology,Masters,3.61,4,Reinforcement Learning Researcher,Goldman Sachs,60,45,Selected,0.7892368167313959,Medium
+489,Lucy Hughes,Female,KTH Royal Institute of Technology,Bachelors,3.7,5,AI Ethics & Compliance Officer,Credit Suisse,89,92,Selected,0.8468167895420493,Medium
+493,Christian Collins,Female,Cornell University,Masters,3.8,4,Reinforcement Learning Researcher,Tesla,84,71,Selected,0.6631914210798758,Low
+494,Dylan Stewart,Male,Zhejiang University,Bachelors,3.5,3,AI Ethics & Compliance Officer,EY,72,65,Selected,0.7723211081829462,Medium
+495,Sarah Thompson,Male,Duke University,Masters,3.6,2,Deep Learning Specialist,Bain & Company,80,86,Selected,0.6098913058887242,Low
+498,Mark White,Male,Aalto University,Bachelors,3.64,1,Data Architect (AI Infrastructure),ExxonMobil,60,46,Selected,0.5438224889823394,Low
+502,Eric Walker,Male,Technical University of Munich,Masters,3.66,3,NLP Engineer (Natural Language Processing),SAP,75,51,Selected,0.8852319518504186,High
+503,David Johnson,Male,University of Manchester,Bachelors,3.7,0,Data Architect (AI Infrastructure),Capgemini,75,81,Selected,0.9979918559350236,High
+512,Henry Phillips,Male,Imperial College London,Bachelors,3.42,3,AI Research Scientist,Intel,93,87,Selected,0.731950684402414,Medium
+514,Jacob Turner,Female,University of Washington,Masters,3.72,0,NLP Engineer (Natural Language Processing),Broadcom,55,60,Selected,0.8926213839582695,High
+518,Ella Ward,Female,Leiden University,Bachelors,3.42,2,AI Product Manager,Mercedes-Benz,48,45,Rejected,0.8207850654006199,Medium
+521,Stephanie King,Female,Sorbonne University,Masters,3.58,2,Computer Vision Engineer,TotalEnergies,64,61,Rejected,0.5212261264348221,Low
+522,Scott Young,Female,RWTH Aachen University,Bachelors,3.51,5,Reinforcement Learning Researcher,Visa,87,48,Selected,0.9176312888579561,High
+523,Christian Collins,Female,London School of Economics,Bachelors,3.65,5,AI Ethics & Compliance Officer,Cisco,80,74,Rejected,0.7281625020770112,Medium
+525,Nicole Hall,Female,University of California Los Angeles,Masters,3.56,2,AI Product Manager,Nestlé,57,74,Selected,0.761254326767719,Medium
+527,Samantha Green,Female,University of São Paulo,Bachelors,3.8,5,AI Product Manager,Amazon,87,59,Selected,0.753033150550887,Medium
+532,Patrick Hill,Male,Monash University,Bachelors,3.78,4,Data Architect (AI Infrastructure),Citigroup,68,48,Rejected,0.8756231727026761,High
+536,Jacob Turner,Male,University of Vienna,Masters,3.51,0,Data Architect (AI Infrastructure),Mercedes-Benz,90,58,Selected,0.7056990450024208,Medium
+542,Daniel Carter,Male,Purdue University,Masters,3.55,4,Reinforcement Learning Researcher,McKinsey & Company,66,67,Selected,0.6439873949952813,Low
+543,Victoria Henderson,Female,Stanford University,Masters,3.74,4,Deep Learning Specialist,Salesforce,91,75,Selected,0.9126115402653252,High
+544,Lucy Hughes,Male,University of Virginia,Masters,3.41,5,MLOps Engineer,Microsoft,92,92,Selected,0.9548312863754169,High
+548,Lauren Wright,Female,University of California Los Angeles,Masters,3.68,1,MLOps Engineer,Boston Consulting Group,85,79,Selected,0.7571562364837398,Medium
+555,Lucy Hughes,Male,Fudan University,Masters,3.55,4,AI Product Manager,McKinsey & Company,48,73,Rejected,0.6885895959089146,Low
+576,Amanda Walker,Female,University of Wisconsin–Madison,Bachelors,3.44,5,AI Product Manager,HSBC,68,57,Selected,0.9145108928282584,High
+585,John Miller,Male,Vienna University of Technology,Masters,3.54,1,AI Research Scientist,Amazon,60,72,Selected,0.8800352765952559,High
+589,Zachary Morris,Male,University of Auckland,Bachelors,3.5,5,Machine Learning Engineer,Morgan Stanley,72,55,Rejected,0.9821502423792821,High
+591,John Miller,Male,University of the Witwatersrand,Masters,3.42,0,NLP Engineer (Natural Language Processing),Stripe,50,60,Rejected,0.8624922564623381,High
+593,Christopher Moore,Male,University of São Paulo,Masters,3.74,5,AI Research Scientist,Boeing,49,54,Selected,0.8678332617989397,High
+594,Zachary Morris,Female,Osaka University,Masters,3.46,0,AI Product Manager,PepsiCo,61,57,Selected,0.8869430654924161,High
+597,John Miller,Male,Tel Aviv University,Bachelors,3.71,4,MLOps Engineer,ExxonMobil,55,73,Selected,0.5058019179856692,Low
+604,Steven Harris,Female,Sorbonne University,Bachelors,3.77,1,MLOps Engineer,Toyota,90,64,Rejected,0.6389980443846192,Low
+605,Anna White,Male,London School of Economics,Masters,3.45,2,MLOps Engineer,Mercedes-Benz,85,68,Rejected,0.729018618750775,Medium
+607,Hannah Adams,Male,Carnegie Mellon University,Masters,3.65,3,Machine Learning Engineer,Chevron,92,56,Selected,0.9363450808574341,High
+614,Emily Davis,Male,University of Michigan,Masters,3.75,2,MLOps Engineer,Cognizant,50,77,Selected,0.7556895633687615,Medium
+621,Isabella Cox,Female,University of St Andrews,Masters,3.79,0,AI Product Manager,Procter & Gamble,67,66,Rejected,0.7725801909436465,Medium
+622,Penelope Jenkins,Female,University of Helsinki,Bachelors,3.73,2,AI Research Scientist,Cognizant,68,87,Rejected,0.7151729267684137,Medium
+627,Rachel Harris,Female,University of Washington,Masters,3.52,5,NLP Engineer (Natural Language Processing),Tesla,91,84,Selected,0.9876701758431545,High
+628,Elizabeth Young,Male,University of Wisconsin–Madison,Masters,3.64,3,Data Architect (AI Infrastructure),PwC,81,59,Selected,0.7128453669690957,Medium
+629,Scarlett Ross,Male,University of Minnesota,Bachelors,3.7,2,AI Research Scientist,ExxonMobil,86,51,Selected,0.9530512103127499,High
+632,Patrick Hill,Female,University of Copenhagen,Masters,3.44,4,Machine Learning Engineer,Meta,64,92,Rejected,0.8295961010948971,Medium
+634,Samuel Green,Female,Stanford University,Masters,3.64,5,Reinforcement Learning Researcher,JP Morgan Chase,74,57,Rejected,0.6140602808009363,Low
+635,Benjamin Scott,Female,Aarhus University,Masters,3.48,3,Reinforcement Learning Researcher,Tesla,70,47,Selected,0.9311836922987279,High
+638,Paul Martin,Female,University of St Andrews,Masters,3.41,2,AI Research Scientist,Samsung,60,67,Rejected,0.7140980131284469,Medium
+643,Jonathan Lopez,Female,King’s College London,Bachelors,3.4,5,AI Product Manager,ExxonMobil,76,51,Selected,0.8529992462159379,High
+646,Mark White,Female,University of Michigan,Masters,3.78,0,Deep Learning Specialist,Intel,48,57,Selected,0.9133873845596667,High
+648,Michael Brown,Male,Duke University,Bachelors,3.57,2,Machine Learning Engineer,Broadcom,73,89,Selected,0.8395765542086304,Medium
+650,Christian Collins,Female,University of Vienna,Bachelors,3.45,3,MLOps Engineer,ExxonMobil,82,94,Rejected,0.6182112757235638,Low
+653,Layla Powell,Male,KTH Royal Institute of Technology,Masters,3.54,0,MLOps Engineer,Boston Consulting Group,58,54,Rejected,0.786164748936026,Medium
+655,Penelope Jenkins,Male,Vienna University of Technology,Masters,3.65,0,AI Ethics & Compliance Officer,Oracle,89,55,Selected,0.9888288076336111,High
+668,Scott Young,Female,University of Warwick,Masters,3.68,5,AI Product Manager,UBS,80,45,Selected,0.6422687435493482,Low
+678,Ethan Mitchell,Male,ETH Zurich,Masters,3.51,2,AI Ethics & Compliance Officer,McKinsey & Company,89,76,Selected,0.6886413651533665,Low
+687,Lily Peterson,Female,Pontifical Catholic University of Chile,Bachelors,3.49,3,Deep Learning Specialist,Unilever,68,51,Rejected,0.8926215998475047,High
+691,Grace Cooper,Male,Vienna University of Technology,Masters,3.59,4,Machine Learning Engineer,McKinsey & Company,84,48,Selected,0.9689072827420451,High
+692,Jason Lewis,Female,University of the Witwatersrand,Masters,3.8,5,Reinforcement Learning Researcher,BMW,85,91,Rejected,0.6915621562289584,Low
+694,Austin Morgan,Female,Aalto University,Bachelors,3.55,0,NLP Engineer (Natural Language Processing),Netflix,59,92,Rejected,0.5383905292339273,Low
+700,Avery Barnes,Female,University of Waterloo,Bachelors,3.67,1,Machine Learning Engineer,Google,83,79,Selected,0.8418204872737003,Medium
+706,Steven Harris,Male,University of Warwick,Masters,3.65,0,AI Product Manager,Capgemini,64,69,Rejected,0.8009490045340475,Medium
+708,Isabella Cox,Male,University of Toronto,Masters,3.72,5,Computer Vision Engineer,Morgan Stanley,66,69,Selected,0.7176605453471663,Medium
+718,Nathan Sanchez,Female,University of Maryland,Bachelors,3.41,5,MLOps Engineer,VMware,59,52,Selected,0.5199340137243316,Low
+722,Alexander Adams,Male,Ludwig Maximilian University of Munich,Masters,3.63,1,AI Ethics & Compliance Officer,Shell,91,68,Selected,0.6302399620001314,Low
+724,Zachary Morris,Male,New York University,Masters,3.48,5,Reinforcement Learning Researcher,Mastercard,85,94,Selected,0.5684111227166837,Low
+726,Scarlett Ross,Male,University of Vienna,Masters,3.47,4,Data Architect (AI Infrastructure),HSBC,53,85,Rejected,0.8428716527646444,Medium
+727,Michael Brown,Male,Arizona State University,Masters,3.54,2,NLP Engineer (Natural Language Processing),BMW,57,64,Selected,0.8597401381147163,High
+740,Chloe Nelson,Female,Weizmann Institute of Science,Masters,3.58,2,AI Ethics & Compliance Officer,JP Morgan Chase,47,64,Rejected,0.9038834204616868,High
+741,Patrick Hill,Female,Monash University,Masters,3.71,1,AI Research Scientist,Mastercard,57,76,Selected,0.7813318094225586,Medium
+749,Zoey Coleman,Male,University of Edinburgh,Bachelors,3.79,4,AI Product Manager,Siemens,58,93,Selected,0.7837132183906407,Medium
+758,Avery Barnes,Male,University of California Los Angeles,Bachelors,3.68,5,AI Product Manager,Toyota,87,82,Selected,0.6424419977428184,Low
+768,William Taylor,Male,University of Vienna,Bachelors,3.64,0,Computer Vision Engineer,Microsoft,88,95,Rejected,0.5006103669582449,Low
+769,Henry Phillips,Male,Carnegie Mellon University,Bachelors,3.77,3,Reinforcement Learning Researcher,Stripe,50,85,Selected,0.8716800602465685,High
+771,Stephanie King,Female,Stockholm University,Masters,3.57,2,AI Product Manager,Goldman Sachs,83,86,Rejected,0.8346828139886404,Medium
+775,Brandon King,Male,University of Wisconsin–Madison,Masters,3.41,2,AI Research Scientist,Meta,54,46,Selected,0.9518337459546149,High
+780,Natalie Hill,Female,University of Pennsylvania,Bachelors,3.57,3,Data Architect (AI Infrastructure),Airbus,62,89,Selected,0.9179148158476371,High
+782,Samantha Green,Female,Technion – Israel Institute of Technology,Masters,3.76,1,AI Research Scientist,SpaceX,93,80,Rejected,0.6272458690773655,Low
+785,William Taylor,Male,University of Sheffield,Bachelors,3.67,5,NLP Engineer (Natural Language Processing),KPMG,89,45,Rejected,0.578461255400574,Low
+787,Nathan Sanchez,Male,Stanford University,Masters,3.46,3,Computer Vision Engineer,Coca-Cola,64,80,Selected,0.7169834810456696,Medium
+791,Austin Morgan,Female,University of Alberta,Masters,3.72,5,NLP Engineer (Natural Language Processing),Square,80,73,Rejected,0.7070427367099679,Medium
+794,Victoria Henderson,Male,Nagoya University,Masters,3.54,3,Data Architect (AI Infrastructure),Cisco,93,92,Rejected,0.6817516475623406,Low
+796,Lily Peterson,Female,Sorbonne University,Masters,3.55,3,AI Product Manager,Cognizant,83,52,Selected,0.8397242247188625,Medium
+802,Anthony Jackson,Female,University of California San Diego,Masters,3.48,1,Computer Vision Engineer,Stripe,67,51,Selected,0.849114990358981,Medium
+803,Christian Collins,Female,University of Helsinki,Masters,3.68,4,Reinforcement Learning Researcher,Stripe,78,66,Rejected,0.9422246792474085,High
+806,Robert Smith,Female,University of Alberta,Masters,3.76,0,Machine Learning Engineer,Adobe,90,56,Rejected,0.9031196284938672,High
+809,Victoria Henderson,Male,University of Adelaide,Masters,3.65,4,Data Architect (AI Infrastructure),Morgan Stanley,56,79,Selected,0.5504072856087954,Low
+810,Brian Robinson,Male,Georgia Institute of Technology,Masters,3.57,3,Data Architect (AI Infrastructure),EY,87,95,Selected,0.6898779898531228,Low
+821,Samuel Green,Male,University of Minnesota,Masters,3.71,4,Machine Learning Engineer,Stripe,78,60,Selected,0.6925645157555649,Low
+855,Avery Barnes,Female,Columbia University,Bachelors,3.78,3,Machine Learning Engineer,Booking.com,55,60,Selected,0.6883844189966264,Low
+856,William Taylor,Female,Arizona State University,Masters,3.52,0,NLP Engineer (Natural Language Processing),Panasonic,79,67,Selected,0.5881366496707827,Low
+863,Benjamin Scott,Male,University of Leeds,Bachelors,3.7,0,AI Product Manager,Unilever,60,83,Rejected,0.952625990540777,High
+864,Anthony Jackson,Male,University of Florida,Masters,3.61,4,Deep Learning Specialist,KPMG,89,45,Rejected,0.5075188949532264,Low
+866,Samuel Green,Male,University of Virginia,Bachelors,3.61,0,AI Research Scientist,Airbus,78,47,Selected,0.7401302035531216,Medium
+867,Christian Collins,Male,University of Geneva,Bachelors,3.54,0,AI Product Manager,Booking.com,69,79,Selected,0.6957435905909357,Low
+873,Andrew Thompson,Male,KAIST,Bachelors,3.64,4,Deep Learning Specialist,PepsiCo,88,74,Rejected,0.8207590192100267,Medium
+877,Isaac Parker,Male,Pennsylvania State University,Bachelors,3.41,0,AI Ethics & Compliance Officer,JP Morgan Chase,77,47,Selected,0.5571474623978356,Low
+882,Rachel Harris,Female,University of Auckland,Masters,3.43,5,Reinforcement Learning Researcher,PayPal,90,59,Rejected,0.8003400170038326,Medium
+887,Jennifer Clark,Female,Cornell University,Bachelors,3.41,5,Computer Vision Engineer,EY,55,76,Rejected,0.8270960279390709,Medium
+888,Samuel Green,Female,Ohio State University,Bachelors,3.41,3,AI Ethics & Compliance Officer,Ford,63,79,Rejected,0.6251356446486357,Low
+892,William Taylor,Male,Northwestern University,Bachelors,3.6,5,NLP Engineer (Natural Language Processing),Mercedes-Benz,68,62,Rejected,0.9894728528779935,High
+894,Samantha Green,Female,University of Warwick,Bachelors,3.41,1,AI Product Manager,Volkswagen,49,76,Selected,0.8084249635388945,Medium
+900,Sophia Richardson,Male,Tel Aviv University,Masters,3.76,4,MLOps Engineer,SpaceX,90,47,Rejected,0.8727327194333774,High
+902,James Anderson,Female,Aarhus University,Masters,3.63,1,Deep Learning Specialist,Credit Suisse,67,57,Rejected,0.5660333392918837,Low
+907,Samantha Green,Female,University of Cape Town,Masters,3.6,0,AI Research Scientist,Accenture,79,73,Rejected,0.8372496187341487,Medium
+908,Kyle Reed,Female,University of Wisconsin–Madison,Bachelors,3.62,1,Computer Vision Engineer,UBS,68,64,Selected,0.5026445326792581,Low
+909,Caleb Evans,Male,University of California Berkeley,Masters,3.8,0,Computer Vision Engineer,SpaceX,60,68,Rejected,0.856101166356857,High
+910,Henry Phillips,Male,King’s College London,Masters,3.79,4,Computer Vision Engineer,Goldman Sachs,84,62,Rejected,0.6355441252188283,Low
+918,Ethan Mitchell,Male,Princeton University,Masters,3.72,1,Machine Learning Engineer,Hitachi,75,50,Selected,0.6289342534174123,Low
+923,Claire Patterson,Female,University of Wisconsin–Madison,Bachelors,3.8,4,AI Ethics & Compliance Officer,SAP,59,50,Selected,0.8953061730184798,High
+931,Madison Wood,Male,University of Queensland,Masters,3.57,1,AI Research Scientist,Google,84,56,Rejected,0.9742412382544761,High
+932,Jennifer Clark,Female,Aarhus University,Bachelors,3.68,4,Deep Learning Specialist,Samsung,49,78,Selected,0.596621248873206,Low
+933,Audrey Long,Male,University of California Los Angeles,Bachelors,3.67,3,Computer Vision Engineer,EY,61,75,Selected,0.6069893792465582,Low
+934,Isabella Cox,Male,Massachusetts Institute of Technology,Bachelors,3.54,1,AI Research Scientist,Salesforce,91,85,Selected,0.7627169274453445,Medium
+935,John Miller,Male,Imperial College London,Bachelors,3.6,2,AI Ethics & Compliance Officer,Siemens,55,57,Selected,0.8833882097418209,High
+937,Kevin Martinez,Male,Heidelberg University,Bachelors,3.43,2,AI Product Manager,Meta,55,55,Selected,0.6564836796501812,Low
+941,Abigail Brooks,Female,Purdue University,Masters,3.62,1,Computer Vision Engineer,LG,77,54,Selected,0.8031742029550958,Medium
+950,Elizabeth Young,Male,Georgia Institute of Technology,Bachelors,3.45,0,AI Product Manager,Cognizant,57,93,Selected,0.8609304816233873,High
+951,Owen Campbell,Male,University of Copenhagen,Bachelors,3.76,0,NLP Engineer (Natural Language Processing),Boeing,59,53,Rejected,0.7646344208391612,Medium
+956,Brandon King,Male,University of Texas at Austin,Bachelors,3.46,1,Computer Vision Engineer,Salesforce,73,63,Selected,0.9660136192311494,High
+964,Lucy Hughes,Female,Ludwig Maximilian University of Munich,Bachelors,3.8,5,Deep Learning Specialist,BMW,78,45,Rejected,0.7567087501987303,Medium
+971,Adam Hall,Male,University of North Carolina at Chapel Hill,Bachelors,3.4,1,AI Research Scientist,Adobe,94,59,Rejected,0.5670342137138549,Low
+972,Daniel Wilson,Male,Princeton University,Masters,3.53,1,AI Research Scientist,Microsoft,58,57,Rejected,0.8102459720764649,Medium
+990,Jonathan Lopez,Male,Vienna University of Technology,Bachelors,3.68,0,AI Product Manager,Microsoft,92,45,Selected,0.9891375725267981,High
+992,Nora Perry,Female,Ohio State University,Masters,3.73,1,Machine Learning Engineer,Chevron,46,47,Selected,0.8704202543048493,High
+994,Scarlett Ross,Male,National University of Singapore,Bachelors,3.44,0,AI Product Manager,Sony,73,71,Rejected,0.9845614717439634,High
+1005,Ella Ward,Male,University of Wisconsin–Madison,Bachelors,3.45,3,MLOps Engineer,SAP,65,51,Selected,0.5571716064915417,Low
+1011,Mark White,Female,Michigan State University,Masters,3.57,3,AI Research Scientist,Netflix,83,67,Selected,0.7279200635760517,Medium
+1014,Stephanie King,Male,Technical University of Munich,Masters,3.62,1,MLOps Engineer,Google,66,74,Rejected,0.5327598376097691,Low
+1020,Ella Ward,Female,University of Adelaide,Masters,3.54,2,Machine Learning Engineer,Visa,47,90,Rejected,0.6446473711678445,Low
+1023,Caleb Evans,Female,University of Nottingham,Bachelors,3.69,0,NLP Engineer (Natural Language Processing),Intel,63,58,Rejected,0.5153617705110825,Low
+1025,Layla Powell,Female,University of Michigan,Masters,3.58,3,AI Ethics & Compliance Officer,Boeing,84,87,Selected,0.5074831707723573,Low
+1035,Jason Lewis,Female,Pontifical Catholic University of Chile,Bachelors,3.66,0,AI Ethics & Compliance Officer,Chevron,68,93,Selected,0.6076118306240623,Low
+1037,Eric Walker,Female,Massachusetts Institute of Technology,Bachelors,3.65,3,Data Architect (AI Infrastructure),UBS,66,76,Rejected,0.5677641882753721,Low
+1046,Isabella Cox,Female,Weizmann Institute of Science,Bachelors,3.74,3,Data Architect (AI Infrastructure),Sony,48,56,Rejected,0.578196664581436,Low
+1057,Nicholas Wright,Male,Northwestern University,Bachelors,3.61,3,NLP Engineer (Natural Language Processing),Cisco,52,84,Selected,0.7659451149603731,Medium
+1061,Lucy Hughes,Female,University of Washington,Masters,3.79,3,AI Research Scientist,Microsoft,49,52,Selected,0.6434034576272967,Low
+1066,Christopher Moore,Male,Columbia University,Bachelors,3.76,3,Computer Vision Engineer,Amazon,93,61,Selected,0.6006968133381089,Low
+1074,Jacob Turner,Female,University of Amsterdam,Masters,3.55,0,Machine Learning Engineer,Nestlé,72,46,Selected,0.53921794639273,Low
+1075,Eric Walker,Female,University of St Andrews,Bachelors,3.47,4,AI Research Scientist,Intel,86,86,Rejected,0.8548437409364313,High
+1076,Scarlett Ross,Female,Australian National University,Masters,3.77,3,AI Product Manager,TotalEnergies,50,64,Rejected,0.9916751719526216,High
+1091,Elizabeth Young,Male,Columbia University,Masters,3.55,2,Data Architect (AI Infrastructure),Uber,54,62,Selected,0.574420938326293,Low
+1099,Ethan Mitchell,Male,University of Geneva,Masters,3.8,4,Computer Vision Engineer,Hitachi,93,94,Selected,0.6889935033918971,Low
+1107,Jordan Bell,Male,Technical University of Munich,Masters,3.57,3,AI Product Manager,Intel,74,64,Rejected,0.6027143966654446,Low
+1109,Jacob Turner,Male,University of Leeds,Bachelors,3.43,0,Deep Learning Specialist,ExxonMobil,85,93,Selected,0.5185565745525278,Low
+1110,Steven Harris,Female,Harvard University,Masters,3.56,0,Data Architect (AI Infrastructure),Capgemini,67,51,Selected,0.6152797146401436,Low
+1111,Victoria Scott,Male,Kyoto University,Masters,3.62,3,MLOps Engineer,Mercedes-Benz,75,62,Selected,0.8276685171015083,Medium
+1118,Hannah Adams,Male,Tel Aviv University,Masters,3.45,4,Data Architect (AI Infrastructure),Barclays,83,77,Selected,0.6713821231938796,Low
+1125,Ethan Mitchell,Female,Delft University of Technology,Masters,3.72,1,Reinforcement Learning Researcher,Bain & Company,86,46,Selected,0.9459103461156797,High
+1126,Brandon King,Male,Stanford University,Bachelors,3.69,4,Deep Learning Specialist,Tesla,72,66,Selected,0.8582009131667857,High
+1132,Grace Cooper,Female,Yale University,Bachelors,3.63,5,Data Architect (AI Infrastructure),SpaceX,93,90,Rejected,0.6061597021101117,Low
+1133,Benjamin Scott,Male,University of Bristol,Masters,3.65,3,NLP Engineer (Natural Language Processing),Unilever,95,63,Selected,0.7938077433622519,Medium
+1135,Austin Morgan,Male,University of British Columbia,Masters,3.43,4,MLOps Engineer,Intel,78,92,Rejected,0.8384622223483011,Medium
+1139,Nicholas Wright,Male,Osaka University,Masters,3.56,2,Data Architect (AI Infrastructure),Volkswagen,81,89,Rejected,0.9315820868165255,High
+1141,Kyle Reed,Female,University of Southern California,Masters,3.52,1,MLOps Engineer,IBM,47,91,Rejected,0.6826016404634279,Low
+1144,Daniel Wilson,Male,University of Edinburgh,Bachelors,3.79,4,AI Product Manager,ExxonMobil,62,83,Rejected,0.6700533049211577,Low
+1150,Ethan Mitchell,Female,University of Chicago,Masters,3.49,3,Data Architect (AI Infrastructure),BMW,72,84,Selected,0.8090906353479297,Medium
+1153,Robert Smith,Male,Chinese University of Hong Kong,Masters,3.57,3,Machine Learning Engineer,JP Morgan Chase,78,68,Selected,0.8750149485407839,High
+1154,Grace Cooper,Female,Pennsylvania State University,Masters,3.62,0,NLP Engineer (Natural Language Processing),Capgemini,56,87,Rejected,0.789115361199956,Medium
+1157,Sophia Richardson,Female,Georgia Institute of Technology,Masters,3.62,5,MLOps Engineer,Ford,46,56,Rejected,0.9794377754183445,High
+1160,Nathan Sanchez,Female,University of Bristol,Bachelors,3.64,0,Reinforcement Learning Researcher,Broadcom,66,71,Rejected,0.6167713544510693,Low
+1162,Kevin Martinez,Female,Princeton University,Masters,3.46,1,Reinforcement Learning Researcher,Oracle,51,79,Selected,0.7103144859133164,Medium
+1164,Adam Hall,Female,University of Florida,Bachelors,3.71,5,MLOps Engineer,HSBC,80,64,Selected,0.8413224193548108,Medium
+1166,Mia Howard,Female,University of Toronto,Bachelors,3.53,2,Reinforcement Learning Researcher,Shell,57,88,Rejected,0.7971960428044409,Medium
+1168,Victoria Scott,Female,Peking University,Masters,3.64,2,Data Architect (AI Infrastructure),Square,86,70,Rejected,0.6139263968807624,Low
+1170,Joshua Garcia,Male,University of California San Diego,Masters,3.55,2,Reinforcement Learning Researcher,Deloitte,48,86,Selected,0.8734628142224222,High
+1188,Elizabeth Young,Male,University of the Witwatersrand,Bachelors,3.46,1,AI Ethics & Compliance Officer,Adobe,95,60,Rejected,0.6122923119503731,Low
+1197,Lauren Wright,Female,University of California Los Angeles,Bachelors,3.47,5,MLOps Engineer,Goldman Sachs,83,70,Selected,0.846521819380623,Medium
+1209,James Anderson,Male,University of Queensland,Masters,3.71,4,AI Research Scientist,UBS,89,65,Rejected,0.7742651179415465,Medium
+1210,Henry Phillips,Female,New York University,Masters,3.57,2,MLOps Engineer,Boston Consulting Group,66,66,Selected,0.7258851397386489,Medium
+1211,Amanda Walker,Female,University of Zurich,Masters,3.65,5,Reinforcement Learning Researcher,BMW,79,83,Selected,0.840160320774554,Medium
+1215,Sarah Thompson,Male,University of Geneva,Masters,3.59,2,NLP Engineer (Natural Language Processing),Salesforce,87,69,Rejected,0.8881088558143894,High
+1217,Daniel Carter,Female,University of Nottingham,Bachelors,3.79,3,NLP Engineer (Natural Language Processing),Samsung,93,71,Rejected,0.6584264481196145,Low
+1219,Daniel Carter,Male,Ohio State University,Bachelors,3.42,5,Computer Vision Engineer,Credit Suisse,72,91,Selected,0.6832679430795341,Low
+1238,Henry Phillips,Female,University of Adelaide,Masters,3.74,4,MLOps Engineer,Barclays,52,74,Rejected,0.6446457542906294,Low
+1239,Laura Martinez,Male,University of Pennsylvania,Masters,3.57,2,NLP Engineer (Natural Language Processing),Uber,65,53,Selected,0.5417999957120898,Low
+1245,Aaron Edwards,Male,Aalto University,Bachelors,3.58,2,AI Ethics & Compliance Officer,General Electric,48,91,Rejected,0.6109162873361753,Low
+1254,Jessica Garcia,Male,University of Cambridge,Masters,3.66,4,Computer Vision Engineer,Airbnb,88,55,Selected,0.8243633062875897,Medium
+1259,Lauren Wright,Male,Delft University of Technology,Masters,3.67,5,AI Research Scientist,BP,73,60,Rejected,0.5127510236335644,Low
+1260,Dylan Stewart,Female,University of Wisconsin–Madison,Bachelors,3.43,0,Machine Learning Engineer,Shell,75,65,Selected,0.6812939916149106,Low
+1265,Owen Campbell,Male,University of Helsinki,Masters,3.74,2,Computer Vision Engineer,Microsoft,69,47,Selected,0.9256606145523789,High
+1268,Samuel Green,Male,Johns Hopkins University,Bachelors,3.76,4,AI Product Manager,Volkswagen,71,45,Rejected,0.9776057500013537,High
+1279,Penelope Jenkins,Male,Hong Kong University of Science and Technology,Bachelors,3.6,5,Reinforcement Learning Researcher,Boeing,58,76,Rejected,0.5961413976838478,Low
+1285,Jason Lewis,Male,Eindhoven University of Technology,Bachelors,3.43,5,AI Research Scientist,PwC,70,48,Rejected,0.6293306517783526,Low
+1289,Patrick Hill,Female,Zhejiang University,Masters,3.77,0,NLP Engineer (Natural Language Processing),Panasonic,49,48,Selected,0.7627183385874436,Medium
+1293,Kyle Reed,Male,University of Calgary,Masters,3.73,3,Computer Vision Engineer,PayPal,84,83,Rejected,0.8467100939611364,Medium
+1295,Jason Lewis,Male,University of Bristol,Masters,3.43,3,AI Product Manager,Nestlé,52,71,Rejected,0.87717228445008,High
+1296,Jessica Garcia,Male,University of California Los Angeles,Masters,3.69,1,Deep Learning Specialist,Siemens,64,75,Selected,0.5723786295019442,Low
+1298,Michael Brown,Female,University of Otago,Masters,3.51,1,MLOps Engineer,Adobe,55,73,Selected,0.7429430325069856,Medium
+1299,Sarah Thompson,Male,University of Copenhagen,Masters,3.48,2,AI Research Scientist,BMW,60,46,Selected,0.58068564406961,Low
+1301,Jessica Garcia,Female,Australian National University,Masters,3.52,5,NLP Engineer (Natural Language Processing),Sony,62,53,Selected,0.8312031476053949,Medium
+1305,Henry Phillips,Female,Tel Aviv University,Masters,3.76,1,AI Product Manager,Capgemini,54,45,Rejected,0.6696502352933585,Low
+1309,Christopher Moore,Female,Eindhoven University of Technology,Masters,3.41,2,Computer Vision Engineer,ExxonMobil,75,76,Rejected,0.524072223370994,Low
+1310,Madison Wood,Male,University of Calgary,Bachelors,3.46,4,AI Research Scientist,Hitachi,61,74,Rejected,0.8483329796921488,Medium
+1326,Ian Cook,Female,University of Alberta,Masters,3.47,2,Reinforcement Learning Researcher,TotalEnergies,89,76,Selected,0.8670222293473593,High
+1328,Lily Peterson,Female,University of Florida,Bachelors,3.62,3,Data Architect (AI Infrastructure),Stripe,67,59,Selected,0.9623012958686965,High
+1334,Jordan Bell,Male,University of Amsterdam,Masters,3.57,1,AI Research Scientist,Ford,81,88,Rejected,0.7292995809535221,Medium
+1338,Sophia Richardson,Male,University of Bristol,Masters,3.68,5,NLP Engineer (Natural Language Processing),Deloitte,50,80,Rejected,0.9125338796442937,High
+1346,Noah Perez,Female,University of São Paulo,Masters,3.42,1,Machine Learning Engineer,Sony,72,54,Rejected,0.5692265559817776,Low
+1347,Owen Campbell,Male,Nagoya University,Masters,3.56,5,NLP Engineer (Natural Language Processing),PayPal,63,88,Rejected,0.8666492763106031,High
+1352,Ethan Mitchell,Male,University of Washington,Bachelors,3.51,4,Data Architect (AI Infrastructure),Mastercard,45,76,Selected,0.5423016942832146,Low
+1357,Elizabeth Young,Female,University of North Carolina at Chapel Hill,Masters,3.8,1,Deep Learning Specialist,SAP,65,95,Rejected,0.7062442867267712,Medium
+1365,Anthony Jackson,Male,University of Sydney,Masters,3.5,1,AI Product Manager,Ford,94,49,Selected,0.5482512209047103,Low
+1372,Joshua Garcia,Male,University of Paris-Saclay,Masters,3.5,3,Computer Vision Engineer,Citigroup,71,73,Selected,0.634862659601408,Low
+1391,Kevin Martinez,Female,University of Washington,Bachelors,3.76,4,AI Product Manager,PwC,71,92,Rejected,0.5164389052175344,Low
+1392,Emily Bennett,Female,Ohio State University,Masters,3.79,2,Deep Learning Specialist,Citigroup,53,86,Selected,0.8974000734420815,High
+1393,Jordan Bell,Female,University of Leeds,Masters,3.79,5,Machine Learning Engineer,Unilever,57,52,Rejected,0.6031819871119004,Low
+1395,Laura Martinez,Male,New York University,Bachelors,3.8,3,AI Product Manager,PepsiCo,76,45,Selected,0.7212566898888474,Medium
+1400,John Miller,Male,University of Amsterdam,Bachelors,3.46,2,NLP Engineer (Natural Language Processing),Netflix,46,64,Selected,0.6892291812626845,Low
+1411,Scarlett Ross,Female,Duke University,Masters,3.61,2,Reinforcement Learning Researcher,Broadcom,72,79,Selected,0.7941757259442412,Medium
+1418,Nicholas Wright,Female,University of Oxford,Bachelors,3.78,5,Machine Learning Engineer,SAP,49,95,Rejected,0.7913747282895722,Medium
+1420,Michelle Lewis,Male,Aarhus University,Bachelors,3.75,3,Computer Vision Engineer,Bain & Company,51,92,Rejected,0.9301993823378343,High
+1423,Nathan Sanchez,Female,Technion – Israel Institute of Technology,Masters,3.54,1,AI Research Scientist,Chevron,90,58,Selected,0.9867008019781742,High
+1425,Hannah Adams,Male,Eindhoven University of Technology,Bachelors,3.6,3,NLP Engineer (Natural Language Processing),PwC,94,67,Rejected,0.7300941886331327,Medium
+1426,Kyle Reed,Female,University of Nottingham,Masters,3.62,2,MLOps Engineer,ExxonMobil,83,92,Selected,0.6348438787548498,Low
+1437,Victoria Scott,Female,Georgia Institute of Technology,Masters,3.43,4,Deep Learning Specialist,Boston Consulting Group,85,74,Selected,0.9717952458080908,High
+1443,Victoria Henderson,Male,Aalto University,Bachelors,3.58,5,AI Product Manager,Coca-Cola,55,91,Selected,0.8222258855347946,Medium
+1446,Scott Young,Male,University of Texas at Austin,Bachelors,3.71,5,AI Ethics & Compliance Officer,Cisco,48,65,Rejected,0.6919729316188657,Low
+1447,Grace Cooper,Female,Arizona State University,Masters,3.41,1,Machine Learning Engineer,BP,53,93,Selected,0.9291263194003165,High
+1448,Henry Phillips,Female,University of Sydney,Masters,3.47,0,Deep Learning Specialist,Google,95,87,Rejected,0.7504410314137598,Medium
+1454,Christopher Moore,Male,University of Copenhagen,Masters,3.78,0,NLP Engineer (Natural Language Processing),Credit Suisse,81,77,Rejected,0.616726158848407,Low
+1465,Isabella Cox,Female,University of North Carolina at Chapel Hill,Bachelors,3.58,4,AI Ethics & Compliance Officer,Ford,62,76,Selected,0.8101581860527496,Medium
+1468,William Taylor,Male,University of Warwick,Masters,3.74,0,Machine Learning Engineer,Shell,57,84,Rejected,0.7289732459422726,Medium
+1471,Robert Smith,Male,University of Birmingham,Masters,3.62,1,Data Architect (AI Infrastructure),Meta,51,49,Selected,0.8992939686190085,High
+1474,Isaac Parker,Male,University of Oxford,Bachelors,3.48,1,Deep Learning Specialist,Mastercard,73,83,Rejected,0.6314402490032478,Low
+1479,Samuel Green,Female,University of Washington,Bachelors,3.78,4,MLOps Engineer,Morgan Stanley,74,48,Selected,0.7775687393225315,Medium
+1482,Christian Collins,Female,University of Birmingham,Masters,3.42,1,MLOps Engineer,Visa,85,53,Rejected,0.9192278932197051,High
+1484,Michael Brown,Male,University of New South Wales,Masters,3.61,0,Data Architect (AI Infrastructure),Cisco,69,60,Rejected,0.8688420698158127,High
+1495,Patrick Hill,Female,University of Oxford,Bachelors,3.65,2,AI Ethics & Compliance Officer,General Electric,69,64,Selected,0.8871851356045602,High
+1497,Laura Martinez,Male,Ludwig Maximilian University of Munich,Masters,3.5,2,Machine Learning Engineer,Broadcom,73,76,Rejected,0.6721134294083249,Low
+1499,Audrey Long,Male,Ohio State University,Masters,3.53,0,Deep Learning Specialist,Sony,50,60,Selected,0.704012183807221,Medium
+1500,Nicole Hall,Female,Leiden University,Masters,3.49,3,Machine Learning Engineer,Oracle,73,77,Selected,0.9177949886245002,High
+1503,Emily Davis,Female,University of Bristol,Masters,3.46,4,MLOps Engineer,Oracle,95,90,Selected,0.8352073005038615,Medium
+1509,Jacob Turner,Female,University of Colorado Boulder,Masters,3.65,2,AI Research Scientist,Ford,64,84,Selected,0.9540841495100718,High
+1513,Ian Cook,Female,Cornell University,Bachelors,3.57,2,MLOps Engineer,Uber,45,83,Selected,0.6926765432515276,Low
+1526,Olivia Baker,Male,University of Virginia,Bachelors,3.54,2,Machine Learning Engineer,Unilever,94,73,Rejected,0.5763646928534689,Low
+1528,Brandon King,Male,University of New South Wales,Bachelors,3.53,0,Machine Learning Engineer,NVIDIA,70,77,Selected,0.7001974636941601,Medium
+1533,Lucas Roberts,Female,University of Michigan,Masters,3.54,2,AI Research Scientist,Credit Suisse,70,90,Rejected,0.814274017056938,Medium
+1555,Isaac Parker,Female,Princeton University,Masters,3.75,5,Deep Learning Specialist,Unilever,71,47,Selected,0.7996012370291745,Medium
+1559,Jennifer Clark,Male,University of Oxford,Masters,3.57,2,MLOps Engineer,Toyota,73,45,Selected,0.7333745758862853,Medium
+1560,Mark White,Female,University of Hong Kong,Bachelors,3.41,3,AI Product Manager,HSBC,94,53,Rejected,0.9622496144110672,High
+1563,Steven Harris,Female,University of Chicago,Masters,3.69,3,Reinforcement Learning Researcher,Apple,56,82,Selected,0.9556894530285991,High
+1565,Lucas Roberts,Male,Stockholm University,Bachelors,3.68,1,Machine Learning Engineer,Amazon,88,88,Selected,0.6919799403280964,Low
+1567,Avery Barnes,Female,Heidelberg University,Masters,3.77,1,NLP Engineer (Natural Language Processing),Amazon,59,59,Selected,0.5320846517996525,Low
+1570,Isabella Cox,Female,Leiden University,Bachelors,3.69,5,AI Ethics & Compliance Officer,IBM,77,92,Rejected,0.8074717802759246,Medium
+1571,Andrew Thompson,Female,Arizona State University,Masters,3.51,3,NLP Engineer (Natural Language Processing),ExxonMobil,51,77,Rejected,0.5271389075437416,Low
+1575,Noah Perez,Male,University of Maryland,Bachelors,3.41,2,Machine Learning Engineer,Square,54,65,Selected,0.7348252885484062,Medium
+1577,Nathan Sanchez,Female,Ohio State University,Masters,3.54,5,MLOps Engineer,General Electric,64,92,Selected,0.6737997951143091,Low
+1583,Abigail Brooks,Female,RWTH Aachen University,Bachelors,3.78,3,Data Architect (AI Infrastructure),Deloitte,76,46,Selected,0.7912728090321137,Medium
+1588,Natalie Hill,Male,Polytechnic Institute of Paris,Masters,3.71,3,Reinforcement Learning Researcher,Cisco,48,54,Selected,0.6173517615438164,Low
+1592,Samuel Green,Female,University of Maryland,Masters,3.7,1,AI Ethics & Compliance Officer,BMW,46,64,Selected,0.5140078455521082,Low
+1598,Ryan Clark,Female,University of Zurich,Masters,3.65,3,Reinforcement Learning Researcher,Samsung,86,48,Rejected,0.7018968787713067,Medium
+1600,Henry Phillips,Male,University of Melbourne,Masters,3.8,4,MLOps Engineer,Booking.com,83,52,Rejected,0.6631650158560125,Low
+1601,Joshua Garcia,Male,Sorbonne University,Bachelors,3.6,4,AI Product Manager,Citigroup,46,70,Selected,0.6083550051008065,Low
+1605,Kyle Reed,Male,University of Washington,Bachelors,3.65,4,AI Product Manager,Booking.com,91,78,Selected,0.7554959262381808,Medium
+1614,Lucy Hughes,Female,Shanghai Jiao Tong University,Bachelors,3.62,2,Machine Learning Engineer,KPMG,85,65,Selected,0.7725958532126411,Medium
+1621,Jason Lewis,Female,University of Michigan,Bachelors,3.79,5,Machine Learning Engineer,UBS,93,54,Selected,0.5533780609737065,Low
+1627,Abigail Brooks,Female,Ohio State University,Bachelors,3.55,1,Computer Vision Engineer,Capgemini,82,94,Selected,0.7612454297327702,Medium
+1629,Emily Bennett,Male,University of Toronto,Masters,3.4,5,Deep Learning Specialist,Intel,78,58,Selected,0.8046494342896728,Medium
+1630,Joshua Garcia,Female,McGill University,Masters,3.55,4,MLOps Engineer,Hitachi,91,46,Selected,0.5351875432630648,Low
+1633,Michelle Lewis,Male,University of Geneva,Bachelors,3.59,5,Data Architect (AI Infrastructure),Uber,75,61,Selected,0.6250994049113368,Low
+1634,Brian Robinson,Female,Georgia Institute of Technology,Bachelors,3.76,4,Machine Learning Engineer,Apple,59,69,Selected,0.8860235062977226,High
+1636,Jessica Garcia,Male,Australian National University,Masters,3.6,0,AI Product Manager,Toyota,57,76,Rejected,0.6465731890992307,Low
+1642,Dylan Stewart,Male,Johns Hopkins University,Masters,3.44,1,NLP Engineer (Natural Language Processing),Adobe,52,82,Rejected,0.701121603407121,Medium
+1645,Lucy Hughes,Female,Arizona State University,Masters,3.8,1,AI Ethics & Compliance Officer,Intel,95,51,Selected,0.9369259096165545,High
+1646,Christian Collins,Female,Ludwig Maximilian University of Munich,Bachelors,3.59,4,Computer Vision Engineer,PepsiCo,68,79,Rejected,0.9415537539081671,High
+1661,Kyle Reed,Female,University of Minnesota,Bachelors,3.4,5,Computer Vision Engineer,VMware,91,53,Selected,0.9968485368560185,High
+1665,Victoria Scott,Female,London School of Economics,Bachelors,3.51,4,Deep Learning Specialist,Siemens,69,67,Rejected,0.6271789766105913,Low
+1667,Noah Perez,Female,University of Wisconsin–Madison,Masters,3.47,2,Reinforcement Learning Researcher,Toyota,56,77,Rejected,0.8353548314255594,Medium
+1676,John Miller,Female,University of Manchester,Bachelors,3.77,1,Data Architect (AI Infrastructure),Coca-Cola,84,69,Selected,0.8075617645986557,Medium
+1678,Brandon King,Female,University of Calgary,Masters,3.75,1,AI Ethics & Compliance Officer,PepsiCo,66,60,Rejected,0.6867129401815628,Low
+1679,Lauren Wright,Female,Seoul National University,Masters,3.48,2,AI Research Scientist,Accenture,84,59,Rejected,0.5975895974181835,Low
+1683,Natalie Hill,Female,University of Zurich,Bachelors,3.54,5,NLP Engineer (Natural Language Processing),Capgemini,95,45,Selected,0.7151348771908765,Medium
+1695,Michelle Lewis,Female,RWTH Aachen University,Masters,3.6,0,Deep Learning Specialist,Shell,79,69,Rejected,0.9920768252868838,High
+1697,Avery Barnes,Male,Ludwig Maximilian University of Munich,Bachelors,3.57,5,Machine Learning Engineer,HSBC,64,83,Selected,0.8929107013910242,High
+1698,Owen Campbell,Female,University of Southern California,Bachelors,3.69,2,AI Research Scientist,Ford,77,62,Rejected,0.8553834174480861,High
+1699,Olivia Baker,Female,Fudan University,Masters,3.67,2,AI Research Scientist,Cognizant,73,89,Rejected,0.5676027144021926,Low
+1707,Rachel Harris,Male,University of Michigan,Masters,3.45,2,AI Ethics & Compliance Officer,EY,93,65,Selected,0.9046890339014303,High
+1714,Brian Robinson,Male,Michigan State University,Masters,3.71,1,Computer Vision Engineer,Citigroup,84,90,Selected,0.9603656655560967,High
+1729,Caleb Evans,Female,University of North Carolina at Chapel Hill,Bachelors,3.51,0,AI Research Scientist,Bain & Company,79,59,Rejected,0.8727536368285476,High
+1736,Rachel Harris,Female,Kyoto University,Masters,3.65,5,NLP Engineer (Natural Language Processing),Cisco,89,92,Selected,0.6563600425621289,Low
+1743,Madison Wood,Female,Johns Hopkins University,Bachelors,3.79,5,Computer Vision Engineer,Salesforce,79,93,Rejected,0.5973112635478672,Low
+1746,Abigail Brooks,Female,ETH Zurich,Bachelors,3.79,5,NLP Engineer (Natural Language Processing),SpaceX,90,57,Selected,0.5337227342552517,Low
+1749,Elizabeth Young,Male,McGill University,Masters,3.43,3,Machine Learning Engineer,Salesforce,60,69,Rejected,0.7673756148695281,Medium
+1750,Ella Ward,Female,Polytechnic Institute of Paris,Bachelors,3.56,5,AI Research Scientist,Volkswagen,48,64,Rejected,0.5111998569632672,Low
+1763,Rachel Harris,Male,University of Maryland,Bachelors,3.49,4,MLOps Engineer,Bank of America,82,90,Selected,0.5890248932672016,Low
+1767,David Johnson,Female,Vienna University of Technology,Masters,3.6,1,MLOps Engineer,Square,89,51,Selected,0.9752511766828604,High
+1769,Michelle Lewis,Female,California Institute of Technology,Masters,3.65,4,AI Research Scientist,Salesforce,87,84,Selected,0.8565996238678901,High
+1779,Michelle Lewis,Male,EPFL,Bachelors,3.51,5,AI Product Manager,IBM,48,84,Rejected,0.6106234961200087,Low
+1784,Andrew Thompson,Female,University of British Columbia,Bachelors,3.54,3,Machine Learning Engineer,Visa,82,59,Rejected,0.7571209180241447,Medium
+1785,Victoria Henderson,Male,University of Chicago,Bachelors,3.62,2,Data Architect (AI Infrastructure),IBM,69,57,Rejected,0.9320089862318519,High
+1786,Hannah Adams,Male,University of Melbourne,Bachelors,3.7,2,Machine Learning Engineer,Morgan Stanley,64,67,Rejected,0.6056705284158915,Low
+1792,Ethan Mitchell,Female,Heidelberg University,Bachelors,3.41,1,NLP Engineer (Natural Language Processing),Tesla,50,80,Rejected,0.6199722188854582,Low
+1803,Benjamin Scott,Female,University of Helsinki,Masters,3.57,4,AI Research Scientist,Spotify,74,67,Rejected,0.799401827734302,Medium
+1804,Eric Walker,Male,Monash University,Masters,3.44,2,MLOps Engineer,Bain & Company,82,68,Selected,0.7941968792629008,Medium
+1806,Madison Wood,Male,University of Queensland,Masters,3.78,4,AI Ethics & Compliance Officer,Siemens,68,45,Rejected,0.7045371915388918,Medium
+1807,Emily Davis,Female,University of Wisconsin–Madison,Bachelors,3.6,1,Deep Learning Specialist,Stripe,45,60,Selected,0.5847004160825984,Low
+1808,Mia Howard,Female,Heidelberg University,Masters,3.7,4,Computer Vision Engineer,KPMG,87,86,Rejected,0.8762372929142981,High
+1811,Ryan Clark,Female,University of Michigan,Masters,3.62,2,Data Architect (AI Infrastructure),BMW,57,55,Selected,0.8754976555418869,High
+1815,Christian Collins,Male,University of Edinburgh,Masters,3.57,3,Reinforcement Learning Researcher,Chevron,49,46,Selected,0.7448281249057618,Medium
+1821,Jason Lewis,Female,University of Copenhagen,Masters,3.77,0,Machine Learning Engineer,Credit Suisse,65,70,Selected,0.5889687892220462,Low
+1823,Joshua Garcia,Male,Aarhus University,Bachelors,3.77,4,Data Architect (AI Infrastructure),Oracle,89,87,Selected,0.6224197331985837,Low
+1824,Scott Young,Male,University of Michigan,Masters,3.43,4,AI Product Manager,Volkswagen,94,58,Selected,0.6356492002902301,Low
+1825,Caleb Evans,Male,University of Leeds,Bachelors,3.43,3,AI Product Manager,Airbnb,81,46,Rejected,0.5895960572941339,Low
+1826,Benjamin Scott,Female,Aalto University,Bachelors,3.78,3,Deep Learning Specialist,Oracle,75,94,Rejected,0.5920038943887536,Low
+1827,Amanda Walker,Female,University of Washington,Masters,3.56,5,AI Product Manager,Citigroup,64,77,Selected,0.6813208942090201,Low
+1834,Nicholas Wright,Male,Michigan State University,Masters,3.72,0,Computer Vision Engineer,Boston Consulting Group,89,61,Selected,0.892942260286532,High
+1836,Claire Patterson,Male,University of Michigan,Bachelors,3.78,0,NLP Engineer (Natural Language Processing),Bain & Company,77,72,Selected,0.9157283479702434,High
+1837,Caleb Evans,Female,University of Melbourne,Bachelors,3.43,2,Reinforcement Learning Researcher,Salesforce,54,76,Rejected,0.941422254945691,High
+1838,Michelle Lewis,Female,University of Edinburgh,Bachelors,3.78,1,Data Architect (AI Infrastructure),Coca-Cola,80,49,Selected,0.7164105996107177,Medium
+1841,Isabella Cox,Male,Simon Fraser University,Masters,3.41,0,AI Product Manager,Amazon,69,92,Rejected,0.9044773032462547,High
+1846,Sophia Richardson,Male,King’s College London,Masters,3.41,1,Machine Learning Engineer,Goldman Sachs,74,76,Rejected,0.717661299818455,Medium
+1850,Laura Martinez,Male,University of Florida,Masters,3.51,0,AI Product Manager,Citigroup,86,78,Selected,0.8819304928138247,High
+1857,Michael Brown,Female,University of Southern California,Masters,3.7,3,Deep Learning Specialist,SAP,83,56,Rejected,0.8817894975411121,High
+1859,Jacob Turner,Male,University of Colorado Boulder,Masters,3.74,3,NLP Engineer (Natural Language Processing),Mastercard,73,76,Selected,0.9937962534080016,High
+1864,Owen Campbell,Male,Kyoto University,Bachelors,3.6,4,MLOps Engineer,Capgemini,94,67,Selected,0.6333459506873432,Low
+1871,Lucy Hughes,Male,RWTH Aachen University,Masters,3.75,0,Deep Learning Specialist,SAP,82,45,Rejected,0.9386085604547938,High
+1872,Steven Harris,Male,Shanghai Jiao Tong University,Bachelors,3.58,1,AI Ethics & Compliance Officer,IBM,80,61,Rejected,0.629694394881612,Low
+1873,Mark White,Female,Purdue University,Bachelors,3.78,4,AI Ethics & Compliance Officer,Microsoft,55,67,Selected,0.7027497729856479,Medium
+1875,Sophia Richardson,Male,New York University,Bachelors,3.8,4,Data Architect (AI Infrastructure),Microsoft,51,63,Selected,0.5300717604423935,Low
+1882,Kyle Reed,Female,Columbia University,Masters,3.61,3,Reinforcement Learning Researcher,PepsiCo,89,59,Selected,0.6587335355373672,Low
+1883,Isaac Parker,Female,University of Birmingham,Bachelors,3.46,5,Data Architect (AI Infrastructure),Panasonic,58,67,Selected,0.976216407390655,High
+1896,Robert Smith,Male,University of Colorado Boulder,Bachelors,3.67,3,AI Research Scientist,Boeing,79,78,Selected,0.7080710715431224,Medium
+1897,Laura Martinez,Male,University of St Andrews,Bachelors,3.4,0,NLP Engineer (Natural Language Processing),Procter & Gamble,81,95,Selected,0.7569720366437707,Medium
+1902,Victoria Scott,Male,Sorbonne University,Masters,3.64,1,AI Product Manager,Microsoft,85,74,Rejected,0.5622327741885988,Low
+1905,Benjamin Scott,Female,Technical University of Munich,Masters,3.43,0,Data Architect (AI Infrastructure),HSBC,85,88,Selected,0.6615134659935169,Low
+1918,Brandon King,Male,University of Michigan,Masters,3.62,2,NLP Engineer (Natural Language Processing),Capgemini,68,53,Selected,0.5600967966542201,Low
+1931,Anthony Jackson,Female,University of Manchester,Masters,3.78,5,Deep Learning Specialist,Bain & Company,57,63,Rejected,0.9876945852337549,High
+1935,Henry Phillips,Female,Duke University,Bachelors,3.46,5,AI Research Scientist,PwC,57,78,Selected,0.5297186629093935,Low
+1936,Lily Peterson,Male,University of Southern California,Masters,3.67,0,Reinforcement Learning Researcher,Tesla,59,86,Selected,0.5883185388623325,Low
+1938,Lauren Wright,Male,Technical University of Munich,Masters,3.67,1,AI Product Manager,Goldman Sachs,60,85,Rejected,0.5781516444164201,Low
+1942,David Johnson,Male,University of Maryland,Bachelors,3.68,4,NLP Engineer (Natural Language Processing),Samsung,61,94,Selected,0.6010315843761294,Low
+1943,Avery Barnes,Male,Leiden University,Bachelors,3.72,4,NLP Engineer (Natural Language Processing),Nestlé,72,58,Rejected,0.5194233210159983,Low
+1954,Daniel Wilson,Male,KAIST,Masters,3.49,2,AI Product Manager,Citigroup,57,72,Selected,0.8847276006071587,High
+1962,Avery Barnes,Female,University of Edinburgh,Bachelors,3.8,0,Reinforcement Learning Researcher,Google,76,85,Rejected,0.5768536071291921,Low
+1966,Stephanie King,Male,London School of Economics,Bachelors,3.79,4,Deep Learning Specialist,Toyota,85,82,Selected,0.8636942215343586,High
+1968,Lily Peterson,Male,University of Auckland,Masters,3.8,5,AI Research Scientist,Salesforce,91,85,Rejected,0.9289171657794181,High
+1969,Kevin Martinez,Male,University of Texas at Austin,Masters,3.49,3,Deep Learning Specialist,Unilever,47,50,Selected,0.7124696276055914,Medium
+1982,Kyle Reed,Male,University of Copenhagen,Masters,3.49,4,Computer Vision Engineer,Morgan Stanley,73,84,Rejected,0.6819911451795484,Low
+1985,Elizabeth Young,Female,Chinese University of Hong Kong,Bachelors,3.66,5,Deep Learning Specialist,Spotify,82,77,Rejected,0.8640284564517862,High
+1993,Ian Cook,Female,University of Toronto,Bachelors,3.74,0,Deep Learning Specialist,Stripe,92,50,Selected,0.8156607843846895,Medium
+1995,Claire Patterson,Female,University of Illinois Urbana-Champaign,Bachelors,3.69,3,Data Architect (AI Infrastructure),Boston Consulting Group,65,52,Selected,0.7401294922169714,Medium
